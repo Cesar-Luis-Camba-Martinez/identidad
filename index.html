@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando la Identidad Juvenil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Encabezado y Navegación -->
+    <header>
+        <div class="logo">Identidad<span>Digital</span></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <nav id="mainNav">
+            <ul>
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#identidad-juvenil" class="nav-link">Identidad Juvenil</a></li>
+                <li><a href="#influencias-externas" class="nav-link">Influencias Externas</a></li>
+                <li><a href="#rol-influencers" class="nav-link">El Rol de los Influencers</a></li>
+                <li><a href="#identidad-autentica" class="nav-link">Identidad Auténtica</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor Principal de Secciones -->
+    <main>
+
+        <!-- Sección 1: Inicio -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h1>¿Quién eres en la era digital?</h1>
+                <p>Descubre cómo se construye la identidad, el impacto del entorno y el camino hacia tu verdadero ser.</p>
+                <a href="#identidad-juvenil" class="btn-primary">Comenzar Exploración</a>
+            </div>
+        </section>
+
+        <!-- Sección 2: Identidad Juvenil -->
+        <section id="identidad-juvenil" class="content-section">
+            <h2>1. La Identidad Juvenil</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>¿Qué es la identidad?</h3>
+                    <p>Es un proceso dinámico de autodescubrimiento. Durante la juventud, se consolidan los valores, gustos, creencias y proyectos de vida que definen a una persona.</p>
+                </div>
+                <div class="card">
+                    <h3>Una etapa de transición</h3>
+                    <p>Los jóvenes experimentan una metamorfosis social y psicológica, buscando responder a la gran pregunta: <em>"¿Quién soy yo?"</em> mientras se distancian de las estructuras infantiles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Influencias Externas -->
+        <section id="influencias-externas" class="content-section alt-bg">
+            <h2>2. Influencias Externas</h2>
+            <p class="section-intro">La construcción del "yo" no ocurre de forma aislada; está fuertemente moldeada por factores exógenos.</p>
+            <div class="features-list">
+                <div class="feature-item">
+                    <strong>Entorno Social y Familiar:</strong> Las primeras pautas de conducta, expectativas y tradiciones provienen del núcleo familiar y la comunidad inmediata.
+                </div>
+                <div class="feature-item">
+                    <strong>Cultura y Medios de Comunicación:</strong> La música, las series, el cine y la publicidad imponen narrativas estéticas y de comportamiento globales.
+                </div>
+                <div class="feature-item">
+                    <strong>Presión de Pares:</strong> La necesidad inherente de pertenencia a un grupo puede condicionar decisiones, formas de vestir e incluso ideologías políticas o sociales.
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: El Rol de los Influencers -->
+        <section id="rol-influencers" class="content-section">
+            <h2>3. El Impacto de los Influencers</h2>
+            <p class="section-intro">En el ecosistema digital, los creadores de contenido se han convertido en los nuevos referentes de socialización.</p>
+            <div class="grid-container">
+                <div class="card highlight">
+                    <h3>Modelos de Conducta</h3>
+                    <p>A través de pantallas, dictan tendencias, imponen estilos de vida estandarizados y mercantilizan la cotidianidad, creando la ilusión de cercanía y perfección.</p>
+                </div>
+                <div class="card highlight">
+                    <h3>El Efecto Algoritmo</h3>
+                    <p>Los algoritmos de las redes sociales refuerzan ciertos sesgos e ideales estéticos, fragmentando la percepción de la realidad y generando dinámicas de comparación constante.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 5: Identidad Auténtica -->
+        <section id="identidad-autentica" class="content-section alt-bg">
+            <h2>4. Hacia una Identidad Auténtica</h2>
+            <div class="action-box">
+                <h3>Construyendo el Autoconcepto Real</h3>
+                <p>La autenticidad radica en la capacidad de filtrar conscientemente las presiones externas y los estímulos digitales, permitiendo que las decisiones nazcan de la reflexión propia y no de la aprobación ajena.</p>
+                
+                <div class="interactive-panel">
+                    <h4>Pautas para la Autenticidad</h4>
+                    <ul>
+                        <li>Desarrollar un pensamiento crítico frente al contenido digital.</li>
+                        <li>Fomentar la desconexión tecnológica para la introspección.</li>
+                        <li>Validar la propia autoestima fuera de métricas como 'likes' o seguidores.</li>
+                    </ul>
+                    <button id="btnReflexion" class="btn-secondary">Generar una Reflexión Corta</button>
+                    <p id="outputReflexion" class="reflexion-text"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; 2026 Plataforma de Concienciación Juvenil. Desarrollado con fines educativos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
